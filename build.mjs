@@ -83,4 +83,5 @@ document.getElementById("f").addEventListener("submit",async e=>{
 
 mkdirSync("dist", { recursive: true });
 writeFileSync("dist/index.html", page);
+writeFileSync("dist/test.html", "<!doctype html><title>test</title><h1>test ok</h1>");
 console.log("built dist/index.html", page.length, "bytes");
